@@ -1,0 +1,12 @@
+.gradle/
+build/
+app/build/
+app/.cxx/
+.kotlin/
+.idea/
+local.properties
+*.iml
+# optional local release-signing material (never committed)
+bundl.jks
+keystore.properties
+dist/
